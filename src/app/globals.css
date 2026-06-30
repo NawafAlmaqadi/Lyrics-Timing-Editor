@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+* { scrollbar-width: thin; scrollbar-color: #374151 transparent; }
+html { overflow: hidden; }
+body { @apply bg-gray-950 text-white; -webkit-font-smoothing: antialiased; }
